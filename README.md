@@ -15,7 +15,7 @@ Java Battleship CLI brings the tactical naval warfare experience directly to you
 
 ## Preview
 
-![Application demo walkthrough](https://github.com/user-attachments/assets/4aabaa47-23dc-4b42-876b-61f011a0ef35)
+![Application demo walkthrough](https://github.com/user-attachments/assets/e0c35bef-e252-480c-8858-42671c9914e9)
 
 ### Features
 
@@ -50,5 +50,5 @@ The following software dependencies are required:
 If you just want to play the game without compiling the source code:
 
 1. Head over to the [Releases Page](../../releases/latest)
-2. Download the latest `battleship-cli.jar` file
-3. Run the application from your terminal with `java -jar battleship-cli.jar`
+2. Download `battleship-cli.jar`
+3. Run the app from your terminal `java -jar battleship-cli.jar`
